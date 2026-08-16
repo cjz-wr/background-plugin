@@ -1,8 +1,14 @@
 # dsh-background
 
-DeepSeek Harness plugin: Background plugin: durable background image/video preference, General settings row, and document presenter. Extracted from the harness monorepo by
-`scripts/extract-plugin.mjs`; installable from the plugin marketplace or any
-GitHub repo carrying the `dsh-plugin` topic.
+[English](README.md) | [中文](README.zh-CN.md)
+
+DeepSeek Harness plugin: Background plugin. Supports local or online images/videos, and allows adjusting the opacity.
+
+![Global](./image1.png)
+![Demo](./image.png)
+
+**Settings UI**
+![Settings](./image2.png)
 
 ## Install
 
@@ -10,8 +16,15 @@ From the Web 插件 (Plugins) settings surface, search this repository and click
 install, or from the CLI:
 
 ```sh
-dsh plugin --profile <name> add github:<owner>/<repo>
+dsh plugin --profile <name> add github:cjz-wr/background-plugin
 ```
+
+Replace `<name>` with your own profile, usually `web`, for example:
+
+```sh
+dsh plugin --profile web add github:cjz-wr/background-plugin
+```
+
 
 A newly installed bundle layer composes on the next process boot.
 
