@@ -6,6 +6,7 @@ DeepSeek Harness plugin: Background plugin. Supports local or online images/vide
 
 ![Global](./image1.png)
 ![Demo](./image.png)
+<video src="./1.mp4" controls width="100%"></video>
 
 **Settings UI**
 ![Settings](./image2.png)

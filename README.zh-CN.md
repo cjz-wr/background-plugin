@@ -6,6 +6,7 @@ DeepSeek Harness 插件：背景插件,支持本地或者网络图片/视频，�
 
 ![全局](./image1.png)
 ![demo](./image.png)
+<video src="./1.mp4" controls width="100%"></video>
 
 **设置界面**
 ![设置](./image2.png)
